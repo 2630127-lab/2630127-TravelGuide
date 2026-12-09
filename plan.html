@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip - Rohtas Fort</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header>
+    <h1>Explore Pakistan</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="visit.html">Visit</a>
+        <a href="plan.html">Plan Your Trip</a>
+    </nav>
+</header>
+
+<div class="container">
+    <main>
+        <h1>Plan Your Trip</h1>
+        <p>Fill in this form to make a simple travel plan for Rohtas Fort.</p>
+
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Traveller Details</legend>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required autofocus>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="Enter 11 digits starting with 03" placeholder="03001234567">
+
+                <label for="city">Departure City</label>
+                <input type="text" id="city" name="city" list="cities">
+                <datalist id="cities">
+                    <option value="Lahore">
+                    <option value="Islamabad">
+                    <option value="Rawalpindi">
+                    <option value="Jhelum">
+                    <option value="Gujrat">
+                </datalist>
+
+                <label for="people">Number of Travellers</label>
+                <input type="number" id="people" name="people" min="1" max="12" value="1">
+
+                <label for="date">Arrival Date</label>
+                <input type="date" id="date" name="date" min="2026-12-08" required>
+
+                <label for="time">Arrival Time</label>
+                <input type="time" id="time" name="time">
+            </fieldset>
+
+            <fieldset>
+                <legend>Trip Preferences</legend>
+
+                <p>Trip Type</p>
+                <input type="radio" id="solo" name="trip" value="solo" checked>
+                <label class="inline-label" for="solo">Solo</label>
+                <input type="radio" id="family" name="trip" value="family">
+                <label class="inline-label" for="family">Family</label>
+                <input type="radio" id="friends" name="trip" value="friends">
+                <label class="inline-label" for="friends">Friends</label>
+
+                <label for="transport">Transport</label>
+                <select id="transport" name="transport">
+                    <optgroup label="By Road">
+                        <option value="car" selected>Car</option>
+                        <option value="bus">Bus</option>
+                        <option value="taxi">Taxi</option>
+                    </optgroup>
+                    <optgroup label="By Rail or Air">
+                        <option value="train">Train</option>
+                        <option value="plane">Plane</option>
+                    </optgroup>
+                </select>
+
+                <p>Activities</p>
+                <input type="checkbox" id="photo" name="activities" value="photography">
+                <label class="inline-label" for="photo">Photography</label><br>
+                <input type="checkbox" id="walk" name="activities" value="history-walk">
+                <label class="inline-label" for="walk">History Walk</label><br>
+                <input type="checkbox" id="food" name="activities" value="food">
+                <label class="inline-label" for="food">Food Tour</label><br>
+                <input type="checkbox" id="hiking" name="activities" value="hiking">
+                <label class="inline-label" for="hiking">Hiking</label>
+
+                <label for="budget">Budget Per Person (PKR)</label>
+                <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+                <label for="requests">Special Requests</label>
+                <textarea id="requests" name="requests" rows="5" cols="40" maxlength="250"></textarea>
+
+                <input type="checkbox" id="agree" name="agree" value="yes" required>
+                <label class="inline-label" for="agree">I agree to be contacted</label>
+            </fieldset>
+
+            <button type="submit">Send Plan</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <p><a href="#top">Back to top</a></p>
+    </main>
+</div>
+
+<footer>
+    <address>Email: <a href="mailto:explore@example.com">explore@example.com</a></address>
+    <p>Image Credits: Simple illustrations made for this student project.</p>
+    <p>Image Source: pixabay.com and unsplash.com</p>
+    <p>Copyright &copy; 2026 Explore Pakistan by Anna Rose</p>
+</footer>
+
+</body>
+</html>
